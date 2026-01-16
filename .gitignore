@@ -1,0 +1,15 @@
+# ML models
+*.keras
+*.h5
+*.pt
+*.pth
+*.onnx
+
+# data / images
+*.zip
+GoogleImages/
+images/
+data/
+
+# env
+.env
